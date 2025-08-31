@@ -1,0 +1,11 @@
+ultralytics
+streamlit
+torch
+numpy
+pillow
+fastapi
+uvicorn
+ultralytics
+pillow
+numpy
+python-multipart
